@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.cinefx.controllers.SeancesController"
+      spacing="15">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20" />
+    </padding>
+
+    <Label text="🎬 Gestion des Séances" style="-fx-font-size: 24px; -fx-font-weight: bold;" />
+
+    <ListView fx:id="seancesListView" prefHeight="350" />
+
+    <HBox spacing="10">
+        <Button text="➕ Programmer une séance" disable="true" />
+        <Button text="⬅️ Retour" onAction="#onRetour" />
+    </HBox>
+</VBox>

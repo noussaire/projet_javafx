@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.cinefx.controllers.AccueilController"
+      alignment="CENTER" spacing="20">
+    <padding>
+        <Insets top="30" right="30" bottom="30" left="30" />
+    </padding>
+
+    <Label text="🎬 CineFX" style="-fx-font-size: 36px; -fx-font-weight: bold;" />
+    <Label text="Système de Gestion de Cinéma" style="-fx-font-size: 18px; -fx-text-fill: gray;" />
+
+    <Button text="📽️ Gestion des Films" onAction="#onFilms" prefWidth="300" prefHeight="50" />
+    <Button text="🎬 Gestion des Séances" onAction="#onSeances" prefWidth="300" prefHeight="50" />
+    <Button text="🎫 Gestion des Réservations" onAction="#onReservations" prefWidth="300" prefHeight="50" />
+    <Button text="❌ Quitter" onAction="#onQuitter" prefWidth="300" prefHeight="50" />
+</VBox>
